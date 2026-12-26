@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MIT
+
+config ZMK_CONNECTION_LED
+	bool "Connection status LED"
+	depends on BT
+	help
+	  Shows the connection status on the board's onboard LEDs:
+	  blue (led2) when connected, red (led0) when not connected.
+
+	  "Connected" means any of:
+	    - BLE host connection (split central half)
+	    - BLE link to the other half (split peripheral half)
+	    - USB HID connection
+
+	  Requires the board to define led0 (red) and led2 (blue)
+	  as gpio-leds, e.g. the Seeed XIAO BLE (nRF52840).

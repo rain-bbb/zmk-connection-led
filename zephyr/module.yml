@@ -1,0 +1,6 @@
+name: zmk-connection-led
+build:
+  # Folder containing a "CMakeLists.txt" (. = root)
+  cmake: .
+  # Kconfig filepath
+  kconfig: Kconfig
